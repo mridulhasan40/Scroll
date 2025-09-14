@@ -1,9 +1,9 @@
-import Scroll from "./components/Scroll";
+import ProgressSteps from "./components/ProgressSteps";
 
 const App = () => {
   return (
     <div>
-      <Scroll />
+      <ProgressSteps />
     </div>
   );
 };
